@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Made by Caleb Kenaz C. Linsangan -->
+<head>
+ <title>GLORIUS</title>
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+ <style>
+
+   body
+ {
+   font-family: Arial, sans-serif;
+   background-color: #BCA591;
+}
+
+button {
+    background-color: #2c2f33;
+    color: white;
+    border: none;
+    padding: 20px  100px;
+    border-radius: 23px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #5b6eae;
+}
+
+button2 {
+    background-color: #2c2f33;
+    color: white;
+    border: none;
+    padding: 20px  100px;
+    border-radius: 23px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button2:hover {
+    background-color: #5b6eae;
+}
+
+.menu {
+   background-color: #DABCA1;
+   border-radius: 0 0 25px 25px;
+   position: relative;
+   top: -10px;
+   text-align: center;
+
+}
+
+
+.menu ul {
+   list-style-type: none;
+   margin: 0;
+   padding: 0;
+
+}
+
+.menu ul li {
+   display: inline;
+}
+
+.menu ul li a {
+    display: inline-block;
+    padding: 20px 25px;
+    color: #000;
+    text-decoration: none;
+
+}
+
+.menu ul li a span {
+ font-size: 20px;
+ letter-spacing: 2px;
+ color: #000000;
+ font-family:Open sans;
+
+ }
+
+
+
+.menu ul li a span:hover {
+     color:#656A67;
+
+ }
+
+ .bold {
+     font-weight: 600;
+ }
+
+
+ .separator {
+   font-size: 50px;
+   font-weight: normal;
+ }
+
+ .card {
+    background-image: url("./pics/card1.webp");
+     border-radius: 8px;
+     padding: 20px;
+     margin: auto;
+     width: 1500px;
+     height: 500px;
+     border: 2px solid transparent;
+     transition: border-color 0.3s ease;
+     background-size: 100%;
+     border-color:#BCA591;
+
+ }
+
+ .card:hover {
+     border-color: #ffffff;
+ }
+
+ .card2 {
+    background-image: url("./pics/card2.webp");
+     border-radius: 8px;
+     padding: 20px;
+     margin: auto;
+     width: 1500px;
+     height: 500px;
+     border: 2px solid transparent;
+     transition: border-color 0.3s ease;
+     background-size: 100%;
+     border-color:#BCA591;
+ }
+
+ .card2:hover {
+     border-color: #ffffff;
+ }
+
+ .card3 {
+    background-image: url("./pics/card3.webp");
+     border-radius: 8px;
+     padding: 20px;
+     margin: auto;
+     width: 1500px;
+     height: 500px;
+     border: 2px solid transparent;
+     transition: border-color 0.3s ease;
+     background-size: 100%;
+     border-color:#BCA591;
+ }
+
+ .card3:hover {
+     border-color: #ffffff;
+ }
+
+
+
+ .card-content {
+   text-align: left;
+   padding: 150px 75px;
+   font-family: Montserrat;
+   font-weight: 500;
+ }
+
+ .card-content3 {
+   text-align: left;
+   padding: 150px 75px;
+   font-family: Montserrat;
+   font-weight: 500;
+   color:white;
+ }
+
+
+.whitebutton {
+  background: white;
+  color: black;
+}
+
+.whitebutton:hover{
+  background:gray;
+}
+
+/* IDS*/
+#logo {
+  font-weight:400;
+  font-family: Anton;
+  font-size: 30px;
+  letter-spacing: 5px;
+  text-align: right;
+
+}
+
+
+hr{
+   border: 1px solid white;
+}
+</style>
+
+
+
+
+
+
+
+<script>
+
+function mice() {
+window.location.replace("mice.html")
+}
+function keyboards() {
+window.location.replace("keyboards.html")
+}
+function comingsoon() {
+alert("Coming Soon!")
+}
+
+</script>
+
+</head>
+
+
+<body>
+   <nav class="menu">
+       <ul>
+           <li class="separator">|</li>
+           <li><a href="#"><span id="logo">GLORIUS</span></a></li>
+          <li class="separator">|</li>
+     </ul>
+   </nav>
+   <br><br><br><br><br>
+
+   <script>
+       var x = localStorage.getItem("name");
+       document.write("<span style='font-size: 30px; font-family: Anton, sans-serif; margin-left: 5em;'>Welcome&nbsp;" + x + "!</span>");
+   </script>
+
+   <div class="card">
+       <div class="card-content">
+           <h2 style="font-size:50px; font-family:Montserrat; letter-spacing:4px; line-height:10px;">Mice</h2>
+           <p style="color:#055380;font-size: 30px;margin: 10px 0;">Starts at ₱1,999.00</p>
+           <p>Game all day at peak performance thanks to the ergonomic</p>
+           <p>support and ultralight weight of our mice.</p>
+           <button onclick="mice()">Shop Now</button>
+       </div>
+   </div>
+   <br><br><br><br><br><br><br><br><br><br><br><br>
+   <div class="card2">
+       <div class="card-content">
+           <h2 style="font-size:50px; font-family:Montserrat; letter-spacing:4px; line-height:10px;">Keyboards</h2>
+           <p style="color:green;font-size: 30px;margin: 10px 0;">Starts at ₱5,800.00</p>
+           <p>Unlock your full potential with our keyboards designed for peak performance.</p>
+           <p>Dominate your favorite games and tasks all day long. </p>
+           <button onclick="keyboards()">Shop Now</button>
+       </div>
+   </div>
+   <br><br><br><br><br><br><br><br><br><br><br><br>
+   <div class="card3" >
+       <div class="card-content3">
+           <h2 style="font-size:50px; font-family:Montserrat; letter-spacing:4px; line-height:10px;">Keycaps</h2>
+           <p style="color:#fff;font-size: 30px;margin: 10px 0;">Starts at ₱999.00</p>
+           <p>Elevate your typing experience with our premium keycaps. </p>
+           <p>Our keycaps offer unparalleled tactile feedback and durability</p>
+           <button onclick="comingsoon()" class="whitebutton">Shop Now</button>
+       </div>
+   </div>
+   <br><br><br><br><br><br>
+
+<hr>
+
+<p align="left">
+Made by Caleb Kenaz C. Linsangan | Grade 8 Class
+</p>
+</body>
+</html>

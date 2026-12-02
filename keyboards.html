@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Made by Caleb Kenaz C. Linsangan -->
+<head>
+ <title>GLORIUS | Keyboards</title>
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+ <style>
+
+   body {
+     font-family: 'Open Sans', sans-serif;
+     background-color: #BCA591;
+   }
+
+   button {
+     background-color: #2c2f33;
+     color: white;
+     border: none;
+     padding: 20px 60px;
+     border-radius: 15px;
+     cursor: pointer;
+     transition: background-color 0.3s ease;
+     font-size: 18px;
+   }
+
+   button:hover {
+     background-color: #5b6eae;
+   }
+
+
+   .menu {
+      background-color: #DABCA1;
+      border-radius: 0 0 25px 25px;
+      position: relative;
+      top: -10px;
+      text-align: center;
+
+   }
+
+
+   .menu ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+
+   }
+
+   .menu ul li {
+      display: inline;
+   }
+
+   .menu ul li a {
+       display: inline-block;
+       padding: 20px 25px;
+       color: #000;
+       text-decoration: none;
+
+   }
+
+   .menu ul li a span {
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: #000000;
+    font-family:Open sans;
+  }
+
+
+   .menu ul li a span:hover {
+        color:#656A67;
+
+    }
+
+    .separator {
+      font-size: 50px;
+      font-weight: normal;
+    }
+
+   .card {
+     background-color: #DABCA1;
+     border-radius: 8px;
+     padding: 20px;
+     margin: auto;
+     width: 600px;
+     height: 800px;
+     border: 2px solid transparent;
+     transition: border-color 0.3s ease;
+     background-size: 100%;
+     border-color: #BCA591;
+   }
+
+   .card:hover {
+     border-color: #ffffff;
+   }
+
+   .card-content {
+     text-align: center;
+     padding: 50px;
+     font-family: 'Montserrat', sans-serif;
+     font-weight: 500;
+   }
+
+   h2 {
+     font-size: 40px;
+     font-weight: bold;
+     margin-bottom: 20px;
+   }
+
+   hr{
+      border: 1px solid white;
+
+   }
+
+   p {
+     font-size: 24px;
+     margin: 10px 0;
+   }
+
+   .image-dropdown-container {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     font-size: 20px;
+     font-weight: 500;
+   }
+   .values{
+     padding: 5px 10px;;
+   }
+   img.mice-image {
+     margin-bottom: 20px;
+   }
+
+   select {
+     padding: 10px;
+     border-radius: 5px;
+     color: black;
+     font-size: 16px;
+   }
+   #logo {
+     font-weight:400;
+     font-family: Anton;
+     font-size: 30px;
+     letter-spacing: 5px;
+     text-align: right;
+   }
+
+ </style>
+ <script>
+ function total() {
+     var a = document.getElementById("keyboard1").value;
+     var b = document.getElementById("keyboard2").value;
+     var c = document.getElementById("keyboard3").value;
+
+     if (a == 0 && b == 0 && c == 0) {
+         alert("Please select an item you want to purchase.");
+     } else {
+         if (a < 0 || b < 0 || c < 0) {
+             alert("Please enter valid quantities.");
+         } else {
+             var total = 7200 * a + 20900 * b + 5800 * c;
+             alert("Your total receipt amount is ₱" + total + ".00. Thank you for your purchase. See us again next time!");
+             window.location.href = "main.html";
+         }
+     }
+ }
+
+
+ function browsemice() {
+ window.location.replace("mice.html")
+ }
+ function comingsoon() {
+ alert("Coming Soon!")
+ }
+
+ function keyboard1()
+ {
+ var keyboard1 = document.getElementById("dropdown1").value;
+ var image = document.getElementById("image1");
+ if (keyboard1=="Black")
+ {
+ image.src="./pics/keyboards/GMMK2.webp";
+ }
+ else if (keyboard1=="White")
+ {
+ image.src="./pics/keyboards/GMMK2white.webp";
+ }
+ }
+
+ function keyboard2()
+ {
+ var mice2 = document.getElementById("dropdown2").value;
+ var image = document.getElementById("image2");
+ if (mice2=="Black")
+ {
+ image.src="./pics/black.webp";
+ alert("Out of Stock")
+ }
+ else if (mice2=="White")
+ {
+ image.src="./pics/keyboards/GMMKPRO.webp";
+
+ }
+ }
+
+ function keyboard3()
+ {
+ var mice3 = document.getElementById("dropdown3").value;
+ var image = document.getElementById("image3");
+ if (mice3=="Black")
+ {
+ image.src="./pics/keyboards/GMMKNumpad.webp";
+ }
+ else if (mice3=="White")
+ {
+ image.src="./pics/keyboards/GMMKNumpadwhite.webp";
+ }
+ }
+
+ function addkeyboard1()
+ {
+ var txt = document.getElementById("keyboard1").value;
+ txt++
+ document.getElementById("keyboard1").value = txt;
+ }
+
+
+ function subkeyboard1()
+ {
+ var txt = document.getElementById("keyboard1").value;
+ if (txt>=1)
+ {
+ txt--
+ document.getElementById("keyboard1").value = txt;
+ }}
+
+ function addmice2()
+ {
+ var txtc = document.getElementById("keyboard2").value;
+ txtc++
+ document.getElementById("keyboard2").value = txtc;
+ }
+
+ function submice2()
+ {
+ var txtc = document.getElementById("keyboard2").value;
+ if (txtc>=1)
+ {
+ txtc--
+ document.getElementById("keyboard2").value = txtc;
+ }}
+
+
+ function addmice3()
+ {
+ var txtw = document.getElementById("keyboard3").value;
+ txtw++
+ document.getElementById("keyboard3").value = txtw;
+ }
+
+
+ function submice3()
+ {
+ var txtw = document.getElementById("keyboard3").value;
+ if (txtw>=1)
+ {
+ txtw--
+ document.getElementById("keyboard3").value = txtw;
+ }}
+ </script>
+</head>
+
+
+<body>
+  <nav class="menu">
+      <ul>
+          <li class="separator">|</li>
+          <li><a href="main.html"><span id="logo">GLORIUS</span></a></li>
+         <li class="separator">|</li>
+    </ul>
+  </nav>
+   <br><br><br><br><br>
+
+   <script>
+       var x = localStorage.getItem("name");
+       document.write("<span style='font-size: 30px; font-family: Anton, sans-serif; margin-left: 21em;'>Welcome to Checkout&nbsp;" + x + "!</span>");
+   </script>
+
+   <div class="card">
+       <div class="card-content">
+           <h2>GMMK 2</h2>
+
+           <div class="image-dropdown-container">
+               <img src="./pics/keyboards/GMMK2white.webp" id="image1" class="mice-image" height="352px" width="400px">
+               <br>
+               Color:
+               <select id="dropdown1" size="1" onchange="keyboard1()">
+                   <option value="None"></option>
+                   <option value="White">White</option>
+                   <option value="Black">Black</option>
+               </select>
+               Quantity:
+               <input type="textbox" id="keyboard1" value="0">
+               <div style="display: inline-block;">
+                 <input class="values" type="button" onclick="addkeyboard1()" value="+">
+                 <input class="values" type="button" onclick="subkeyboard1()" value="-">
+               </div>
+           </div>
+           <p>₱7,200.00</p>
+       </div>
+   </div>
+   <br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+   <div class="card">
+       <div class="card-content">
+           <h2>GMMK PRO</h2>
+
+           <div class="image-dropdown-container">
+               <img src="./pics/keyboards/GMMKPRO.webp" id="image2" class="mice-image" height="352px" width="400px">
+               <br>
+               Color:
+               <select id="dropdown2" size="1" onchange="keyboard2()">
+                   <option value="None"></option>
+                   <option value="White">White</option>
+                   <option value="Black">Black</option>
+               </select>
+               Quantity:
+               <input type="textbox" id="keyboard2" value="0">
+               <div style="display: inline-block;">
+                 <input class="values" type="button" onclick="addmice2()" value="+">
+                 <input class="values" type="button" onclick="submice2()" value="-">
+             </div>
+           </div>
+           <p>₱20,900.00</p>
+       </div>
+   </div>
+   <br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+   <div class="card">
+       <div class="card-content">
+           <h2>GMMK Numpad</h2>
+
+           <div class="image-dropdown-container">
+               <img src="./pics/keyboards/GMMKNumpadwhite.webp" id="image3" class="mice-image" height="352px" width="400px">
+               <br>
+               Color:
+               <select id="dropdown3" size="1" onchange="keyboard3()">
+                   <option value="None"></option>
+                   <option value="White">White</option>
+                   <option value="Black">Black</option>
+               </select>
+
+               Quantity:
+               <input type="textbox" id="keyboard3" value="0">
+               <div style="display: inline-block;">
+                 <input class="values" type="button" onclick="addmice3()" value="+">
+                 <input class="values" type="button" onclick="submice3()" value="-">
+              </div>
+           </div>
+           <p>₱5,800.00</p>
+       </div>
+   </div>
+   <div align="center">
+   <button onclick="total()"value="Check Out" style="margin:100px;">Check Out</button>
+   <br>
+   <hr>
+   <p>Game all day at peak performance thanks to the ergonomic
+   support and ultralight weight of our mice.</p>
+    <button onclick="browsemice()"value="Check Out">Browse Our Mice!</button>
+ </div>
+</body>
+</html>
